@@ -1,5 +1,3 @@
-# Roadmap
-
 Have feedback or ideas? [Join the roadmap discussion](https://github.com/devdotfast/whiteboard/discussions/812).
 
 ## Next few weeks
