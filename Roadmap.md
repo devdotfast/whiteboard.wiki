@@ -3,9 +3,7 @@ Have feedback or ideas? [Join the roadmap discussion](https://github.com/devdotf
 ## Next few weeks
 
 - Continue fixing issues raised on [GitHub](https://github.com/devdotfast/whiteboard/issues) and [Discord](https://discord.gg/wYvd2cpMQg). Keep the feedback coming!
-- Reintroduce commenting.
-  - Leave comments on a whiteboard and get answers from the authoring agent inline, like you're reviewing your intern's PRs again.
-  - We used to have this but thought people wouldn't want it. We were wrong!
+
 - Rework the UI so you can plan and write specs in Whiteboard.
   - Code with your agent of choice, then review the code alongside the original spec in Whiteboard.
   - Give the UI a general facelift, potentially bringing back a left navigation bar like VS Code's.
@@ -14,8 +12,11 @@ Have feedback or ideas? [Join the roadmap discussion](https://github.com/devdotf
   - Package the Whiteboard server with the VS Code LSP host so you can install it on a server as a single binary.
   - Make the UI a shell for local and remote reviews. Both should look and behave the same way and coexist.
 - Push some Whiteboard state back to GitHub, including approving and merging PRs.
-- ~~Send notifications when whiteboards are done.~~ ([#745](https://github.com/devdotfast/whiteboard/pull/745))
 - Open files in an external editor.
+- Enable full theme customization and importing vscode themes explicitly, support theming review documents separately from inline code blocks
+- ~~Send notifications when whiteboards are done.~~ 
+- ~~Reintroduce commenting -- Leave comments on a whiteboard and get answers from the authoring agent inline!~~ 
+
 
 ## End of year (existential)
 
