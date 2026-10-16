@@ -8,12 +8,13 @@ Have feedback or ideas? [Join the roadmap discussion](https://github.com/devdotf
   - Code with your agent of choice, then review the code alongside the original spec in Whiteboard.
   - Give the UI a general facelift, potentially bringing back a left navigation bar like VS Code's.
   - Include support for multiple repositories.
-- Ship an MVP of remote access over SSH.
-  - Package the Whiteboard server with the VS Code LSP host so you can install it on a server as a single binary.
-  - Make the UI a shell for local and remote reviews. Both should look and behave the same way and coexist.
+
 - Push some Whiteboard state back to GitHub, including approving and merging PRs.
 - Open files in an external editor.
 - Enable full theme customization and importing vscode themes explicitly, support theming review documents separately from inline code blocks
+- ~~Ship an MVP of remote access over SSH.~~
+  - ~~Package the Whiteboard server with the VS Code LSP host so you can install it on a server as a single binary.~~
+  - ~~Make the UI a shell for local and remote reviews. Both should look and behave the same way and coexist.~~
 - ~~Send notifications when whiteboards are done.~~ 
 - ~~Reintroduce commenting -- Leave comments on a whiteboard and get answers from the authoring agent inline!~~ 
 
